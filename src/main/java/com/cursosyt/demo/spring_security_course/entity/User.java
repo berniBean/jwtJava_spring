@@ -18,6 +18,9 @@ import jakarta.persistence.Table;
 import jakarta.validation.constraints.NotBlank;
 import com.cursosyt.demo.spring_security_course.util.Role;
 
+import java.util.List;
+
+
 @Entity
 @Table(name = "customer")
 public class User implements UserDetails {
@@ -46,10 +49,23 @@ public class User implements UserDetails {
 
         if(role.getPermissions() == null) return null;
 
-       return role.getPermissions().stream().map(each -> {
+        List<SimpleGrantedAuthority> authorities =  role.getPermissions().stream().map(each -> {
             String permission = each.name();
             return new SimpleGrantedAuthority(permission); 
         }).collect(Collectors.toList());
+
+
+        authorities.add(new SimpleGrantedAuthority("ROLE_" + role.name()));
+
+
+        return authorities;
+
+
+        //return permissions as GrantedAuthority
+    //    return role.getPermissions().stream().map(each -> {
+    //         String permission = each.name();
+    //         return new SimpleGrantedAuthority(permission); 
+    //     }).collect(Collectors.toList());
     }
     @Override
     public String getPassword() {

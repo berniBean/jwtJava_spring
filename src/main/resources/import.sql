@@ -1,6 +1,6 @@
-INSERT INTO customer (username, name, password, role) VALUES ('lmarquez', 'luis márquez', '$2a$10$Lwtl0yngqwBTU..azuY3i.8B/UNhOsxDQXCOlFE6EvwYLF0HyNfoG', 'ROLE_CUSTOMER');
-INSERT INTO customer (username, name, password, role) VALUES ('fperez', 'fulano pérez', '$2a$10$Ipy6UgsYzmkGt9iVttR5.OxnitgOjHb8txbSPIPL3fXSKcHKB48Zy', 'ROLE_ASSISTANT_ADMINISTRATOR');
-INSERT INTO customer (username, name, password, role) VALUES ('mhernandez', 'mengano hernández', '$2a$10$YlQTSGG.5UKq4cmbwAlZUe/LS5JgHvxCAet/v9dTGJCaCXGRDPIsm', 'ROLE_ADMINISTRATOR');
+INSERT INTO customer (username, name, password, role) VALUES ('lmarquez', 'luis márquez', '$2a$10$Lwtl0yngqwBTU..azuY3i.8B/UNhOsxDQXCOlFE6EvwYLF0HyNfoG', 'CUSTOMER');
+INSERT INTO customer (username, name, password, role) VALUES ('fperez', 'fulano pérez', '$2a$10$Ipy6UgsYzmkGt9iVttR5.OxnitgOjHb8txbSPIPL3fXSKcHKB48Zy', 'ASSISTANT_ADMINISTRATOR');
+INSERT INTO customer (username, name, password, role) VALUES ('mhernandez', 'mengano hernández', '$2a$10$YlQTSGG.5UKq4cmbwAlZUe/LS5JgHvxCAet/v9dTGJCaCXGRDPIsm', 'ADMINISTRATOR');
 
 
 -- CREACIÓN DE CATEGORIAS

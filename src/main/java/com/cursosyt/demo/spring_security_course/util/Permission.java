@@ -3,6 +3,7 @@ package com.cursosyt.demo.spring_security_course.util;
 public enum Permission {
 
     READ_ALL_PRODUCTS,
+    READ_ONE_PRODUCT,
     SAVE_ONE_PRODUCT,
     CREATE_ONE_PRODUCT,
     DISABLE_ONE_PRODUCT,
@@ -10,6 +11,7 @@ public enum Permission {
 
 
     READ_ALL_CATEGORIES,
+    READ_ONE_CATEGORY,
     SAVE_ONE_CATEGORY,
     CREATE_ONE_CATEGORY,
     DISABLE_ONE_CATEGORY,
